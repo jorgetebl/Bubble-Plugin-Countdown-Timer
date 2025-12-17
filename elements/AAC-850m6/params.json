@@ -1,0 +1,203 @@
+{
+    "add_hover_pressed": false,
+    "add_is_visible": true,
+    "can_fit_height": true,
+    "can_fit_width": true,
+    "category": "visual elements",
+    "default_dim": {
+        "height": 100,
+        "width": 400
+    },
+    "display": "Countdown Timer",
+    "events": {
+        "AAL": {
+            "caption": "On expires",
+            "doc": "Triggered when the countdown reaches zero",
+            "name": "on_expires"
+        },
+        "AAM": {
+            "caption": "On tick",
+            "doc": "Triggered every second",
+            "name": "on_tick"
+        }
+    },
+    "fields": {
+        "AAD": {
+            "caption": "Target Date",
+            "doc": "The date/time to count down to",
+            "editor": "DynamicValue",
+            "name": "target_date",
+            "rank": 0,
+            "value": "date"
+        },
+        "AAE": {
+            "caption": "Style",
+            "default_val": "boxed",
+            "doc": "Visual style of the countdown",
+            "editor": "Dropdown",
+            "name": "style",
+            "optional": true,
+            "options": "boxed, minimal, flip, circular",
+            "rank": 1
+        },
+        "AAF": {
+            "caption": "Show Days",
+            "default_val": true,
+            "doc": "Show days in countdown",
+            "editor": "DynamicValue",
+            "name": "show_days",
+            "optional": true,
+            "rank": 2,
+            "value": "boolean"
+        },
+        "AAG": {
+            "caption": "Show Hours",
+            "default_val": true,
+            "doc": "Show hours in countdown",
+            "editor": "DynamicValue",
+            "name": "show_hours",
+            "optional": true,
+            "rank": 3,
+            "value": "boolean"
+        },
+        "AAH": {
+            "caption": "Show Minutes",
+            "default_val": true,
+            "doc": "Show minutes in countdown",
+            "editor": "DynamicValue",
+            "name": "show_minutes",
+            "optional": true,
+            "rank": 4,
+            "value": "boolean"
+        },
+        "AAI": {
+            "caption": "Show Seconds",
+            "default_val": true,
+            "doc": "Show seconds in countdown",
+            "editor": "DynamicValue",
+            "name": "show_seconds",
+            "optional": true,
+            "rank": 5,
+            "value": "boolean"
+        },
+        "AAJ": {
+            "caption": "Number Color",
+            "default_val": "rgba(17,24,39,1)",
+            "doc": "Color of the countdown numbers",
+            "editor": "Color",
+            "in_style": true,
+            "name": "number_color",
+            "optional": true,
+            "rank": 6
+        },
+        "AAK": {
+            "caption": "Label Color",
+            "default_val": "rgba(107,114,128,1)",
+            "doc": "Color of the labels (days, hours, etc.)",
+            "editor": "Color",
+            "in_style": true,
+            "name": "label_color",
+            "optional": true,
+            "rank": 7
+        },
+        "AAO": {
+            "caption": "Box Color",
+            "default_val": "rgba(243,244,246,1)",
+            "doc": "Background color for boxed style",
+            "editor": "Color",
+            "in_style": true,
+            "name": "box_color",
+            "optional": true,
+            "rank": 8
+        },
+        "AAP": {
+            "caption": "Expired Message",
+            "default_val": "Time's up!",
+            "doc": "Message to show when countdown expires",
+            "editor": "DynamicValue",
+            "name": "expired_message",
+            "optional": true,
+            "rank": 9,
+            "value": "text"
+        },
+        "AAQ": {
+            "caption": "Labels",
+            "default_val": "Days,Hours,Minutes,Seconds",
+            "doc": "Custom labels (comma-separated)",
+            "editor": "DynamicValue",
+            "name": "labels",
+            "optional": true,
+            "rank": 10,
+            "value": "text"
+        }
+    },
+    "icon": "ion-clock",
+    "platform_type": "web",
+    "property_applications": {
+        "Background": true,
+        "Border": true,
+        "BoxShadow": true,
+        "Font": true,
+        "MinWidth": true,
+        "Padding": true,
+        "resizable": true
+    },
+    "states": {
+        "AAR": {
+            "caption": "Days Left",
+            "doc": "Number of days remaining",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn 0;\n}"
+            },
+            "name": "days_left",
+            "value": "number"
+        },
+        "AAS": {
+            "caption": "Hours Left",
+            "doc": "Number of hours remaining",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn 0;\n}"
+            },
+            "name": "hours_left",
+            "value": "number"
+        },
+        "AAT": {
+            "caption": "Minutes Left",
+            "doc": "Number of minutes remaining",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn 0;\n}"
+            },
+            "name": "minutes_left",
+            "value": "number"
+        },
+        "AAU": {
+            "caption": "Seconds Left",
+            "doc": "Number of seconds remaining",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn 0;\n}"
+            },
+            "name": "seconds_left",
+            "value": "number"
+        },
+        "AAV": {
+            "caption": "Is Expired",
+            "doc": "Whether the countdown has expired",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn false;\n}"
+            },
+            "name": "is_expired",
+            "value": "boolean"
+        },
+        "AAW": {
+            "caption": "Total Seconds Left",
+            "doc": "Total seconds remaining",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn 0;\n}"
+            },
+            "name": "total_seconds_left",
+            "value": "number"
+        }
+    }
+}
+
+

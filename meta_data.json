@@ -1,0 +1,12 @@
+{
+    "categories": {
+        "0": "marketing",
+        "1": "visual elements"
+    },
+    "description": "## Countdown Timer Pro\n\nBeautiful countdown timers with multiple styles for urgency, launches, and events.\n\n## Features\n- Multiple styles (flip clock, circular, minimal, boxed)\n- Count down to specific date/time\n- Count down for duration\n- Customizable colors and fonts\n- Expires event trigger\n- Time zone support\n- Responsive design\n\n## Use Cases\n- Flash sales and promotions\n- Product launches\n- Event countdowns\n- Limited time offers\n- Session timeouts",
+    "license": "commercial",
+    "name": "Countdown Timer Pro",
+    "plugin_instructions": "## Quick Start\n1. Add the Countdown Timer element\n2. Set the target date/time\n3. Choose your style\n4. Customize colors\n5. Handle the expires event"
+}
+
+
